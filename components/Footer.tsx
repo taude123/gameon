@@ -24,7 +24,7 @@ export default function Footer() {
           {/* BRAND */}
           <div>
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-green-600 text-white text-xl">
+              <div className="flex h-11 w-fit items-center justify-center rounded-2xl bg-green-600 text-white text-xl">
                 <span className="mr-1">⚽</span>
                 <span className="mr-1">🏀</span>
                 <span>🥒</span>
